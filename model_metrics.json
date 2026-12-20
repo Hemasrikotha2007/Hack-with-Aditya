@@ -1,0 +1,60 @@
+{
+  "model_name": "LightGBM Gradient Boosting Decision Tree (LGBMRegressor)",
+  "library": "lightgbm 4.7.0",
+  "dataset_file": "crop_dataset_2025_2026_all_crops.csv",
+  "raw_rows": 10000,
+  "base_crops_count": 178,
+  "categories_count": 15,
+  "regions": [
+    "North",
+    "South"
+  ],
+  "date_range": "Jan-2025 to Dec-2026",
+  "train_period": "Jul-2025 to Aug-2026",
+  "test_period": "Sep-2026 to Dec-2026",
+  "train_rows": 4256,
+  "test_rows": 1216,
+  "best_iteration": 363,
+  "r2_score": 0.999,
+  "mae_inr_per_quintal": 209.65,
+  "rmse_inr_per_quintal": 465.24,
+  "mape_pct": 2.44,
+  "accuracy_pct": 97.56,
+  "directional_accuracy_pct": 60.69,
+  "baseline_last_month_mape_pct": 2.6,
+  "improvement_over_baseline_pct": 0.16,
+  "top_features": [
+    {
+      "feature": "qty_lag_1",
+      "importance_pct": 11.75
+    },
+    {
+      "feature": "pct_change_1",
+      "importance_pct": 11.08
+    },
+    {
+      "feature": "qty_ratio_3",
+      "importance_pct": 11.02
+    },
+    {
+      "feature": "pct_change_3",
+      "importance_pct": 9.6
+    },
+    {
+      "feature": "rolling_std_3",
+      "importance_pct": 7.82
+    },
+    {
+      "feature": "crop_id",
+      "importance_pct": 7.05
+    },
+    {
+      "feature": "lag_6",
+      "importance_pct": 6.71
+    },
+    {
+      "feature": "crop_mean_price",
+      "importance_pct": 6.15
+    }
+  ]
+}

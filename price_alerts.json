@@ -1,0 +1,112 @@
+[
+  {
+    "id": "alert_1797750690222",
+    "crop": "Pineapple",
+    "target_price": 2897.0,
+    "condition": "above",
+    "phone": "",
+    "note": "",
+    "owner_id": "user_demo_fpo",
+    "owner_email": "fpo@cropbridge.in",
+    "current_price": 4200.0,
+    "price_source": "data.gov.in Live",
+    "status": "TRIGGERED",
+    "created_at": "2026-12-20T12:41:30+05:30",
+    "triggered_at": "2026-12-20T14:00:02+05:30",
+    "notification": {
+      "message": "CropBridge AI Alert: Pineapple price is now Rs.4,200.00/q (reached/exceeded your target of Rs.2,897.00/q).",
+      "whatsapp_url": "https://wa.me/?text=CropBridge%20AI%20Alert%3A%20Pineapple%20price%20is%20now%20Rs.4%2C200.00/q%20%28reached/exceeded%20your%20target%20of%20Rs.2%2C897.00/q%29.",
+      "sms_url": "sms:?body=CropBridge%20AI%20Alert%3A%20Pineapple%20price%20is%20now%20Rs.4%2C200.00/q%20%28reached/exceeded%20your%20target%20of%20Rs.2%2C897.00/q%29."
+    }
+  },
+  {
+    "id": "alert_1797688055913",
+    "crop": "Apple",
+    "target_price": 8857.21,
+    "condition": "above",
+    "phone": "",
+    "note": "",
+    "current_price": 9850.0,
+    "price_source": "data.gov.in Live",
+    "status": "TRIGGERED",
+    "created_at": "2026-12-19T19:17:35+05:30",
+    "triggered_at": "2026-12-19T23:21:01+05:30",
+    "notification": {
+      "message": "CropBridge AI Alert: Apple price is now Rs.9,850.00/q (reached/exceeded your target of Rs.8,857.21/q).",
+      "whatsapp_url": "https://wa.me/?text=CropBridge%20AI%20Alert%3A%20Apple%20price%20is%20now%20Rs.9%2C850.00/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C857.21/q%29.",
+      "sms_url": "sms:?body=CropBridge%20AI%20Alert%3A%20Apple%20price%20is%20now%20Rs.9%2C850.00/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C857.21/q%29."
+    },
+    "sold_at": "2026-12-20T02:30:20+05:30"
+  },
+  {
+    "id": "alert_1797685955813",
+    "crop": "Mango",
+    "target_price": 8568.0,
+    "condition": "above",
+    "phone": "9392600733",
+    "note": "",
+    "current_price": 8568.18,
+    "price_source": "Dataset (Dec-2026)",
+    "status": "SOLD",
+    "created_at": "2026-12-19T18:42:35+05:30",
+    "triggered_at": "2026-12-19T18:50:19+05:30",
+    "notification": {
+      "message": "CropBridge AI Alert: Mango price is now Rs.8,568.18/q (reached/exceeded your target of Rs.8,568.00/q).",
+      "whatsapp_url": "https://wa.me/919392600733?text=CropBridge%20AI%20Alert%3A%20Mango%20price%20is%20now%20Rs.8%2C568.18/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C568.00/q%29.",
+      "sms_url": "sms:919392600733?body=CropBridge%20AI%20Alert%3A%20Mango%20price%20is%20now%20Rs.8%2C568.18/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C568.00/q%29."
+    },
+    "sold_at": "2026-12-20T10:21:04+05:30"
+  },
+  {
+    "id": "alert_1797684960251",
+    "crop": "Mango",
+    "target_price": 8568.0,
+    "condition": "above",
+    "phone": "9392600733",
+    "note": "",
+    "current_price": 8568.18,
+    "price_source": "Dataset (Dec-2026)",
+    "status": "TRIGGERED",
+    "created_at": "2026-12-19T18:26:00+05:30",
+    "triggered_at": "2026-12-19T18:26:02+05:30",
+    "notification": {
+      "message": "CropBridge AI Alert: Mango price is now Rs.8,568.18/q (reached/exceeded your target of Rs.8,568.00/q).",
+      "whatsapp_url": "https://wa.me/919392600733?text=CropBridge%20AI%20Alert%3A%20Mango%20price%20is%20now%20Rs.8%2C568.18/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C568.00/q%29.",
+      "sms_url": "sms:919392600733?body=CropBridge%20AI%20Alert%3A%20Mango%20price%20is%20now%20Rs.8%2C568.18/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C568.00/q%29."
+    },
+    "sold_at": "2026-12-20T02:31:11+05:30"
+  },
+  {
+    "id": "alert_1797684807008",
+    "crop": "Mango",
+    "target_price": 8568.0,
+    "condition": "above",
+    "phone": "9346017139",
+    "note": "",
+    "current_price": 8568.18,
+    "price_source": "Dataset (Dec-2026)",
+    "status": "TRIGGERED",
+    "created_at": "2026-12-19T18:23:27+05:30",
+    "triggered_at": "2026-12-19T18:23:30+05:30",
+    "notification": {
+      "message": "CropBridge AI Alert: Mango price is now Rs.8,568.18/q (reached/exceeded your target of Rs.8,568.00/q).",
+      "whatsapp_url": "https://wa.me/919346017139?text=CropBridge%20AI%20Alert%3A%20Mango%20price%20is%20now%20Rs.8%2C568.18/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C568.00/q%29.",
+      "sms_url": "sms:919346017139?body=CropBridge%20AI%20Alert%3A%20Mango%20price%20is%20now%20Rs.8%2C568.18/q%20%28reached/exceeded%20your%20target%20of%20Rs.8%2C568.00/q%29."
+    },
+    "sold_at": "2026-12-20T02:31:27+05:30"
+  },
+  {
+    "id": "alert_1797684760684",
+    "crop": "Navy Bean",
+    "target_price": 9000.0,
+    "condition": "above",
+    "phone": "9346017139",
+    "note": "",
+    "current_price": 8156.1,
+    "price_source": "Dataset (Dec-2026)",
+    "status": "ACTIVE",
+    "created_at": "2026-12-19T18:22:40+05:30",
+    "triggered_at": null,
+    "notification": null
+  }
+]

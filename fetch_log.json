@@ -1,0 +1,189 @@
+[
+  {
+    "id": "fetch_1797755402347",
+    "timestamp": "2026-12-20T14:00:00+05:30",
+    "trigger": "scheduled-afternoon",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797749035494",
+    "timestamp": "2026-12-20T12:13:54+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797748295738",
+    "timestamp": "2026-12-20T12:01:33+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797745942377",
+    "timestamp": "2026-12-20T11:22:19+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "ERROR",
+    "http_status": 429,
+    "records_fetched": 0,
+    "data_date": null,
+    "error": "HTTP 429: Too Many Requests"
+  },
+  {
+    "id": "fetch_1797745703264",
+    "timestamp": "2026-12-20T11:18:21+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "ERROR",
+    "http_status": 429,
+    "records_fetched": 0,
+    "data_date": null,
+    "error": "HTTP 429: Too Many Requests"
+  },
+  {
+    "id": "fetch_1797745273144",
+    "timestamp": "2026-12-20T11:11:12+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797745237497",
+    "timestamp": "2026-12-20T11:10:36+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797744785803",
+    "timestamp": "2026-12-20T11:03:04+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797744486448",
+    "timestamp": "2026-12-20T10:58:05+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797744485183",
+    "timestamp": "2026-12-20T10:58:03+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797735158203",
+    "timestamp": "2026-12-20T08:22:37+05:30",
+    "trigger": "scheduled",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "20/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797715371328",
+    "timestamp": "2026-12-20T02:52:49+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "19/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797715354939",
+    "timestamp": "2026-12-20T02:52:32+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "19/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797702726123",
+    "timestamp": "2026-12-19T23:22:04+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "19/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797702661716",
+    "timestamp": "2026-12-19T23:21:00+05:30",
+    "trigger": "manual",
+    "source": "data.gov.in Agmarknet API",
+    "status": "SUCCESS",
+    "http_status": 200,
+    "records_fetched": 10,
+    "data_date": "19/12/2026",
+    "error": null
+  },
+  {
+    "id": "fetch_1797699238240",
+    "timestamp": "2026-12-19T22:23:58+05:30",
+    "trigger": "manual",
+    "source": "Local 2025-2026 Dataset (fallback)",
+    "status": "LOCAL_SYNC",
+    "http_status": null,
+    "records_fetched": 178,
+    "data_date": "2026-12-19",
+    "error": "Synced 178 crops from local dataset & checked alerts. Add free DATA_GOV_API_KEY to .env for live data.gov.in Agmarknet API."
+  },
+  {
+    "id": "fetch_1797687653835",
+    "timestamp": "2026-12-19T19:10:53+05:30",
+    "trigger": "manual",
+    "source": "Local 2025-2026 Dataset (fallback)",
+    "status": "LOCAL_SYNC",
+    "http_status": null,
+    "records_fetched": 178,
+    "data_date": "2026-12-19",
+    "error": "Synced 178 crops from local dataset & checked alerts. Add free DATA_GOV_API_KEY to .env for live data.gov.in Agmarknet API."
+  }
+]

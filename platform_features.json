@@ -1,0 +1,42 @@
+[
+  {
+    "id": "feat_r1_advisor",
+    "title": "R1: Mandi Sell-or-Hold Advisor",
+    "description": "Compares 5 nearest real APMC mandis with fuel/transport, commission, invoices, and India map tracing.",
+    "status": "LIVE",
+    "enabled": true,
+    "updated_at": "2026-12-20T08:00:00+05:30"
+  },
+  {
+    "id": "feat_r2_forecast",
+    "title": "R2: LightGBM 7-Day Forecast & Backtest",
+    "description": "178 crops trained on 2 years of data (97.56% accuracy, MAPE 2.44%, Low/Expected/High intervals).",
+    "status": "LIVE",
+    "enabled": true,
+    "updated_at": "2026-12-20T08:00:00+05:30"
+  },
+  {
+    "id": "feat_r3_pipeline",
+    "title": "R3: Live Data Pipeline & 3x/Day Alerts",
+    "description": "data.gov.in Agmarknet sync, Open-Meteo weather, >48h stale warning, Morning/Afternoon/Night alerts.",
+    "status": "LIVE",
+    "enabled": true,
+    "updated_at": "2026-12-20T08:00:00+05:30"
+  },
+  {
+    "id": "feat_r4_security",
+    "title": "R4: RBAC, JWT, Rate Limits & Audit Log",
+    "description": "bcrypt hashing, role-scoped APIs (403), rate limiting (429), JWT revocation, Unique Farmer IDs.",
+    "status": "LIVE",
+    "enabled": true,
+    "updated_at": "2026-12-20T08:00:00+05:30"
+  },
+  {
+    "id": "feat_r5_i18n_voice",
+    "title": "R5: EN/TE/HI Translations, Voice TTS & STT",
+    "description": "Full English/Telugu/Hindi UI, localized market names, fluent gTTS voice output, mic input & onboarding.",
+    "status": "LIVE",
+    "enabled": true,
+    "updated_at": "2026-12-20T08:00:00+05:30"
+  }
+]
